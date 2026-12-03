@@ -23,13 +23,9 @@ export const FOOTER_COLUMNS: FooterColumn[] = [
   {
     title: 'Selected Work',
     links: [
-      { label: 'Uparzo: E-Commerce SaaS', href: 'https://uparzo.com', isExternal: true },
-      {
-        label: 'Feletrip: Booking Marketplace',
-        href: 'https://www.feletrip.com',
-        isExternal: true,
-      },
-      { label: 'Architecture RFCs', href: '/#architecture' },
+      { label: 'Careproff BD: Food Store', href: 'https://careproffbd.com', isExternal: true },
+      { label: 'Sohozogita: Charity Platform', href: 'https://www.sohozogita.org', isExternal: true },
+      { label: 'All Case Studies', href: '/work' },
     ],
   },
   {

@@ -8,7 +8,7 @@ import { WORK_CONTENT } from '@/data/work'
 export const metadata: Metadata = {
   title: 'Work — Live Builds & Case Studies',
   description:
-    'Live builds from Devtrop: Uparzo multi-tenant e-commerce SaaS, Feletrip hotel booking marketplace, and Biponiq multi-vendor storefront builder. Every claim links to a production site you can open right now.',
+    'Live builds from Devtrop: Sohozogita charity donation platform and Careproff BD organic food e-commerce store. Every claim links to a production site you can open right now.',
   keywords: [
     // Portfolio intent
     'Devtrop portfolio',
@@ -17,21 +17,19 @@ export const metadata: Metadata = {
     'web development case study',
     'software engineering portfolio',
     // Case study names
-    'Uparzo multi-tenant ecommerce SaaS',
-    'Feletrip hotel booking marketplace',
-    'Biponiq multi-vendor storefront builder',
+    'Sohozogita donation platform Bangladesh',
+    'Careproff BD organic food e-commerce',
     // Technical keywords from the builds
-    'Next.js marketplace portfolio',
-    'Prisma PostgreSQL SaaS case study',
-    'multi-tenant architecture example',
+    'Next.js e-commerce portfolio',
     'SSLCommerz payment integration',
-    'SaaS storefront builder portfolio',
-    'hotel booking platform Next.js',
-    'vendor payout marketplace system',
+    'charity donation platform Next.js',
+    'organic food store Bangladesh',
+    'bKash Nagad payment gateway',
+    'Cloudinary Next.js portfolio',
     // Social proof signals
     'live production web apps portfolio',
-    'open source case studies web development',
-    'real web development projects',
+    'real web development projects Bangladesh',
+    'full-stack engineering portfolio',
   ],
   alternates: {
     canonical: `${SITE_CONFIG.url}/work`,
@@ -39,7 +37,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Real Builds, Running in Production — Devtrop',
     description:
-      'Uparzo: multi-tenant e-commerce SaaS with custom domains and subscription billing. Feletrip: hotel booking marketplace with vendor payouts. Biponiq: multi-vendor storefront builder with AI assistant. All three live in production.',
+      'Sohozogita: charity donation platform connecting donors with relief campaigns in Bangladesh. Careproff BD: organic food e-commerce store with pure ghee, honey, and natural staples. Both live in production.',
     url: `${SITE_CONFIG.url}/work`,
     images: [{ url: '/og-default.png', width: 1200, height: 630, alt: 'Devtrop Live Builds' }],
   },
@@ -47,7 +45,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Real Builds, Running in Production — Devtrop',
     description:
-      'Uparzo: multi-tenant e-commerce SaaS. Feletrip: hotel booking marketplace. Biponiq: multi-vendor storefront builder. All live in production.',
+      'Sohozogita: charity donation platform. Careproff BD: organic food e-commerce store. Both live in production.',
     images: ['/og-default.png'],
   },
 }
@@ -70,7 +68,7 @@ const collectionPageJsonLd = {
   url: `${SITE_CONFIG.url}/work`,
   name: 'Work — Live Builds & Case Studies',
   description:
-    'Live builds from Devtrop: multi-tenant SaaS, hotel booking marketplace, and multi-vendor storefront builder. Every claim links to a production site you can open right now.',
+    'Live builds from Devtrop: Sohozogita charity donation platform and Careproff BD organic food e-commerce store. Every claim links to a production site you can open right now.',
   isPartOf: { '@id': `${SITE_CONFIG.url}/#website` },
   mainEntity: {
     '@type': 'ItemList',
