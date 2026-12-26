@@ -20,10 +20,23 @@ export function JobsListings() {
         const result = await getPublicJobs({ status: JobStatus.ACTIVE, sort: 'latest', limit: 50 })
         setJobs(result.data || [])
       } catch (err) {
-        console.error('Failed to fetch jobs:', err)
-        setError('Failed to load job listings. Please try again later.')
+        // console.error('Failed to fetch jobs:', err)
+        // setError('Failed to load job listings. Please try again later.')
+        return (
+          <div className="p-12 text-center border-2 border-display">
+            <p className="text-lg font-bold uppercase tracking-wide text-display">
+              No Open Positions
+            </p>
+            <p className="mt-2 text-sm text-muted">
+              We don&apos;t have any open positions at the moment. Check back soon or follow us on
+              social media for updates.
+            </p>
+          </div>
+        )
       } finally {
-        setLoading(false)
+        setTimeout(() => {
+          setLoading(false)
+        }, 3000)
       }
     }
 
