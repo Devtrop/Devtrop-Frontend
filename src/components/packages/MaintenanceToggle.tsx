@@ -5,7 +5,7 @@ import { type PackagePlan } from '@/data/packages'
 import { whatsappUrl, WHATSAPP_MESSAGES } from '@/lib/whatsapp'
 import { cn } from '@/lib/utils'
 
-const YEARLY_PRICE = '$419'
+const YEARLY_PRICE = '$79'
 
 export function MaintenanceToggle({ plan }: { plan: PackagePlan }) {
   const [yearly, setYearly] = useState(false)
@@ -86,7 +86,7 @@ export function MaintenanceToggle({ plan }: { plan: PackagePlan }) {
                       Save 16%
                     </span> */}
                     <span className="animate-shine inline-block bg-accent px-1.5 py-0.5 text-[10px] font-black uppercase tracking-widest text-inverse">
-                      SAVE 16%
+                      SAVE 20%
                     </span>
                   </div>
                 )}
