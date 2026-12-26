@@ -12,7 +12,7 @@ export const HERO_CONTENT: HeroContent = {
   sectionLabel: 'SYSTEM',
   headlineWords: ['WE', 'ENGINEER', 'SCALABLE', 'WEBSITES'],
   subhead:
-    'Need a website for your business?? But your budget is a little tight! Just book a call for free. May be we could be the right choice.',
+    "Need a new website or a fresh look for your existing one? Let's talk! Book a free call, and let's make it happen.",
   primaryCta: {
     label: 'Book a Discovery Call',
     href: '#contact',
